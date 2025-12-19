@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Season’s Greetings</title>
+
+<style>
+body {
+  margin: 0;
+  padding: 0;
+  background: #0b1d39;
+  font-family: Arial, Helvetica, sans-serif;
+  overflow: hidden;
+}
+
+.wrapper {
+  position: relative;
+  max-width: 600px;
+  margin: auto;
+  background: linear-gradient(180deg, #0b1d39, #1e3c72);
+  color: #ffffff;
+  text-align: center;
+  padding: 40px 20px 60px;
+  border-radius: 14px;
+}
+
+/* Logo */
+.logo img {
+  max-width: 140px;
+  margin-bottom: 20px;
+}
+
+/* Text */
+h1 {
+  font-size: 34px;
+  margin: 10px 0;
+}
+
+h2 {
+  font-size: 22px;
+  font-weight: normal;
+  margin: 0 0 20px;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.footer {
+  margin-top: 35px;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* Snowflakes */
+.snowflake {
+  position: fixed;
+  top: -10px;
+  color: #fff;
+  font-size: 18px;
+  user-select: none;
+  animation: fall linear infinite;
+  z-index: 9999;
+}
+
+/* Confetti */
+.confetti {
+  position: fixed;
+  top: -10px;
+  width: 8px;
+  height: 8px;
+  background-color: red;
+  animation: confettiFall linear infinite;
+  z-index: 9999;
+}
+
+@keyframes fall {
+  0% { transform: translateY(0); opacity: 1; }
+  100% { transform: translateY(800px); opacity: 0.3; }
+}
+
+@keyframes confettiFall {
+  0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(800px) rotate(360deg); opacity: 0.4; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ❄ Snowflakes -->
+<span class="snowflake" style="left:10%;animation-duration:10s;">❄</span>
+<span class="snowflake" style="left:25%;animation-duration:14s;">❅</span>
+<span class="snowflake" style="left:40%;animation-duration:11s;">❆</span>
+<span class="snowflake" style="left:55%;animation-duration:13s;">❄</span>
+<span class="snowflake" style="left:70%;animation-duration:9s;">❅</span>
+<span class="snowflake" style="left:85%;animation-duration:15s;">❆</span>
+
+<!-- 🎉 Confetti -->
+<div class="confetti" style="left:15%;background:#ffcc00;animation-duration:9s;"></div>
+<div class="confetti" style="left:30%;background:#ff4d4d;animation-duration:11s;"></div>
+<div class="confetti" style="left:45%;background:#66ffcc;animation-duration:10s;"></div>
+<div class="confetti" style="left:60%;background:#ff99ff;animation-duration:12s;"></div>
+<div class="confetti" style="left:75%;background:#66b3ff;animation-duration:8s;"></div>
+
+<div class="wrapper">
+
+  <!-- 🔵 UNIVERSITY LOGO -->
+  <div class="logo">
+    <img src="https://your-logo-link-here.png" alt="University Logo">
+  </div>
+
+  <h1>🎄 Merry Christmas 🎄</h1>
+  <h2>& Happy New Year 🎉</h2>
+
+  <p>
+    Warm wishes for a joyful Christmas season and a<br>
+    prosperous, healthy, and successful New Year.
+  </p>
+
+  <p>
+    May this festive season bring happiness, peace,<br>
+    and new opportunities.
+  </p>
+
+  <div class="footer">
+    With warm regards,<br>
+    <strong>Admissions Team</strong><br>
+    <strong>:contentReference[oaicite:0]{index=0}</strong>
+  </div>
+
+</div>
+
+</body>
+</html>
